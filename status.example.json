@@ -1,0 +1,46 @@
+{
+  "title": "Jerr Cloud Status",
+  "subtitle": "Static status page generated from JSON for VPS services, APIs, workers, and domains.",
+  "overall_message": "All systems operational",
+  "uptime_30d": "99.98%",
+  "avg_latency": "142ms",
+  "last_checked": "2 minutes ago",
+  "services": [
+    {
+      "name": "Main Website",
+      "description": "Landing page and public web routes",
+      "status": "operational",
+      "uptime": 99
+    },
+    {
+      "name": "API Gateway",
+      "description": "REST API and authentication endpoints",
+      "status": "operational",
+      "uptime": 98
+    },
+    {
+      "name": "Email Worker",
+      "description": "Inbound routing and mailbox processing",
+      "status": "operational",
+      "uptime": 96
+    },
+    {
+      "name": "Analytics",
+      "description": "Usage dashboard and background aggregation",
+      "status": "degraded",
+      "uptime": 83
+    }
+  ],
+  "incidents": [
+    {
+      "time": "May 1, 2026 · 01:20 UTC",
+      "title": "Analytics latency increased",
+      "description": "Background aggregation was slower than normal. Core website, API, and email routing were not affected."
+    },
+    {
+      "time": "Apr 29, 2026 · 22:10 UTC",
+      "title": "Scheduled maintenance completed",
+      "description": "Database index cleanup completed successfully. No customer-facing downtime."
+    }
+  ]
+}
